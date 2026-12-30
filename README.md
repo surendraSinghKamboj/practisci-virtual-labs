@@ -4,6 +4,8 @@
 
 Website: **https://www.practisci.in**
 
+International edition: **https://www.practisci.com** ([labs](https://www.practisci.com/labs), [physics formulas](https://www.practisci.com/guides/physics-formulas), [chemistry formulas](https://www.practisci.com/guides/chemistry-formulas))
+
 ## What you can do there
 - **Physics labs:** Ohm's law, metre bridge, potentiometer, Young's double slit, photoelectric effect, projectile motion, Carnot engine and more. See the [lab catalogue](https://www.practisci.in/labs).
 - **Chemistry labs:** titration, salt analysis, electrochemistry, atoms and bonds, and a [periodic table game](https://www.practisci.in/play/periodic-table).
@@ -16,4 +18,4 @@ Short explainers with worked numericals: [PractiSci Virtual Lab Notes](https://p
 ## Contact
 support@practisci.com
 
-This repository is a public profile page for the project. The platform itself is hosted at practisci.in.
+This repository is a public profile page for the project. The platform itself is hosted at practisci.in (India) and practisci.com (international).
